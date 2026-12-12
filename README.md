@@ -1,5 +1,5 @@
 # 💫 About Me:
-MCA Student | Aspiring Software Engineer | Web Development | DevOps | AWS | Docker | Terraform | Git
+Software Engineer | Full Stack Developer | React.js | Java | Spring Boot | Cloud & Networking | AWS | Linux | DevOps | Terraform | Git | GitHub
 
 
 ## 🌐 Socials:
